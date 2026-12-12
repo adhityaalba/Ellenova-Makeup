@@ -1,0 +1,170 @@
+export const id = {
+  meta: {
+    title: "Ellenova Makeup — MUA Pengantin Kediri, Solo Putri, Sunda Siger & Hijab",
+    description:
+      "Makeup artist Kediri untuk rias pengantin adat Solo Putri & Sunda Siger, modern, hijab bridal, lamaran, prewedding dan wisuda. Melayani Kediri, Nganjuk, Surabaya, Malang.",
+  },
+  nav: {
+    looks: "Gaya Riasan",
+    services: "Layanan",
+    portfolio: "Portofolio",
+    booking: "Cara Booking",
+    faq: "FAQ",
+    contact: "Lokasi",
+    menu: "Menu",
+    close: "Tutup",
+    langLabel: "Pilih bahasa",
+    skip: "Langsung ke konten",
+  },
+  cta: {
+    primary: "Cek Tanggal & Pricelist",
+    short: "Chat WhatsApp",
+    floating: "Cek tanggal via WhatsApp",
+  },
+  wa: {
+    general:
+      "Halo Ellenova Makeup, saya ingin cek ketersediaan tanggal dan minta pricelist.\nJenis acara: \nTanggal: \nKota/lokasi: ",
+    look: "Halo Ellenova Makeup, saya tertarik riasan {service}. Boleh cek tanggal dan minta pricelist?\nTanggal acara: \nKota/lokasi: ",
+    service:
+      "Halo Ellenova Makeup, saya ingin tanya layanan {service}.\nTanggal acara: \nKota/lokasi: ",
+    skin: "Halo Ellenova Makeup, kulit saya sedang berjerawat/bertekstur. Boleh konsultasi riasan untuk acara saya?\nJenis acara: \nTanggal: ",
+    attire:
+      "Halo Ellenova Makeup, saya ingin tanya paket rias sekaligus busana pengantin (Zada Bride).\nTanggal acara: \nKota/lokasi: ",
+  },
+  hero: {
+    eyebrow: "Makeup Artist · Kediri, Jawa Timur",
+    titleA: "Riasan yang tetap anggun",
+    titleB: "dari akad hingga resepsi usai.",
+    lead: "Rias pengantin adat Solo Putri & Sunda Siger, modern, dan hijab bridal oleh Ellenova R.A. Melayani Kediri, Nganjuk, Surabaya, dan Malang.",
+    secondary: "Lihat gaya riasan",
+    photoAlt: "Potret pengantin hasil riasan Ellenova Makeup",
+  },
+  proof: {
+    ratingLabel: "rating Google Maps",
+    ratingNote: "dari {count} ulasan",
+    postsLabel: "unggahan portofolio",
+    postsNote: "di Instagram",
+    areasLabel: "kota layanan",
+    areasNote: "Kediri · Nganjuk · Surabaya · Malang",
+    hoursLabel: "buka setiap hari",
+    hoursNote: "08.00 – 19.00 WIB",
+  },
+  looks: {
+    kicker: "Pilih gaya riasan",
+    title: "Empat pakem, satu tangan yang teliti.",
+    lead: "Sentuh salah satu gaya untuk melihat ciri khasnya, lalu tanyakan tanggal dengan konsep yang sudah terisi.",
+    ask: "Tanya {look}",
+    items: {
+      solo: {
+        name: "Solo Putri",
+        tag: "Adat Jawa",
+        body: "Paes hitam yang rapi, alis menjangan ranggah, dan sanggul bokor mengkurep. Garis paes dibentuk sesuai proporsi dahi agar anggun dan tetap sesuai pakem.",
+        points: ["Paes presisi sesuai pakem", "Complexion halus di bawah lampu pelaminan", "Cocok untuk akad & resepsi adat"],
+      },
+      sunda: {
+        name: "Sunda Siger",
+        tag: "Adat Sunda",
+        body: "Tampilan segar dan elegan dengan siger yang dipasang proporsional, menonjolkan wajah tanpa terasa berat.",
+        points: ["Pemasangan siger proporsional", "Look segar, tidak pucat", "Detail rambut & aksesori rapi"],
+      },
+      modern: {
+        name: "Modern & Hijab",
+        tag: "Soft glam",
+        body: "Soft glam yang timeless dan flawless — tersedia untuk tampilan berhijab maupun hairdo modern, disesuaikan dengan karakter wajah.",
+        points: ["Hijab styling atau hairdo modern", "Soft glam yang tidak berlebihan", "Tahan lama indoor & outdoor"],
+      },
+      white: {
+        name: "White Series",
+        tag: "Nuansa putih",
+        body: "Konsep riasan bernuansa putih yang lembut, bersih, dan romantis — untuk pengantin yang ingin tampil mewah tanpa ramai.",
+        points: ["Palet lembut & bersih", "Serasi dengan busana putih/gading", "Photogenic di cahaya alami"],
+      },
+    },
+  },
+  services: {
+    kicker: "Layanan lainnya",
+    title: "Bukan hanya hari pernikahan.",
+    lead: "Setiap momen punya kebutuhan riasan yang berbeda — dari kamera prewedding sampai panggung wisuda.",
+    ask: "Tanya layanan ini",
+    items: [
+      { key: "engagement", name: "Lamaran", body: "Riasan segar, lembut, dan manis yang menonjolkan kecantikan alami untuk momen pertunangan." },
+      { key: "prewedding", name: "Prewedding", body: "Dirancang agar photogenic di depan kamera, disesuaikan tema pemotretan studio maupun outdoor." },
+      { key: "graduation", name: "Wisuda", body: "Ringan, segar, dan tahan lama dari prosesi hingga foto bersama keluarga." },
+      { key: "party", name: "Pesta, Bridesmaid & Keluarga", body: "Rias untuk pesta, gala dinner, pendamping pengantin, hingga ibu pengantin dan keluarga." },
+    ],
+  },
+  skin: {
+    kicker: "Spesialis kulit berjerawat & bertekstur",
+    title: "Kulit sedang berjerawat? Riasan tetap bisa halus.",
+    body: "Ellenova punya teknik skin prep dan pengaplikasian complexion khusus untuk menyamarkan kemerahan, bekas jerawat, dan tekstur — hasilnya menyatu dengan kulit, tidak mudah crack, dan nyaman dipakai berjam-jam.",
+    steps: [
+      { name: "Skin prep", body: "Kulit disiapkan dulu agar riasan menempel rata dan tidak mengangkat tekstur." },
+      { name: "Koreksi warna", body: "Kemerahan dan bekas jerawat dinetralkan sebelum foundation." },
+      { name: "Complexion tipis berlapis", body: "Dibangun bertahap supaya tertutup tanpa terlihat tebal di kamera." },
+    ],
+    note: "Contoh hasil bisa dilihat di highlight “Jerawat tekstur” Instagram @ellenova_makeup.",
+    ask: "Konsultasi kondisi kulit",
+    before: "Sebelum",
+    after: "Sesudah",
+    compareLabel: "Geser untuk membandingkan sebelum dan sesudah",
+  },
+  portfolio: {
+    kicker: "Portofolio",
+    title: "1.186 unggahan hasil riasan nyata.",
+    lead: "Sebagian kecil dari portofolio Ellenova. Arsip lengkapnya ada di Instagram.",
+    more: "Buka Instagram @ellenova_makeup",
+    hint: "Geser untuk melihat",
+  },
+  attire: {
+    kicker: "Rias + busana",
+    title: "Riasan dan kebaya yang serasi, diurus bersamaan.",
+    body: "Untuk kebutuhan busana pengantin — kebaya, gaun, dan kelengkapan attire — Ellenova terhubung dengan koleksi Zada Bride, sehingga warna dan detail riasan bisa diselaraskan sejak awal.",
+    link: "Lihat koleksi @zadabride_official",
+    ask: "Tanya paket rias + busana",
+  },
+  process: {
+    kicker: "Cara booking",
+    title: "Lima langkah menuju hari H.",
+    steps: [
+      { name: "Konsultasi & cek tanggal", body: "Kirim tanggal acara, lokasi, dan jenis layanan lewat WhatsApp." },
+      { name: "Pilih paket & konsep", body: "Diskusikan Solo Putri, Sunda Siger, Modern, Hijab, atau White Series — termasuk busana bila perlu." },
+      { name: "Konfirmasi & DP", body: "Tanggal dikunci setelah konfirmasi jadwal dan pembayaran tanda jadi." },
+      { name: "Koordinasi pra-acara", body: "Detail look, kondisi kulit dan saran perawatan sebelum hari H, serta jadwal mulai rias." },
+      { name: "Hari H", body: "Tim hadir tepat waktu di lokasi sampai Anda siap tampil." },
+    ],
+  },
+  areas: {
+    kicker: "Area layanan",
+    title: "Berbasis di Mojoroto, datang ke lokasi Anda.",
+    body: "Home service dan venue service untuk Kediri (kota & kabupaten), Nganjuk, Surabaya, dan Malang — serta area sekitarnya di Jawa Timur sesuai kesepakatan jadwal dan akomodasi.",
+  },
+  faq: {
+    kicker: "Pertanyaan umum",
+    title: "Sebelum Anda chat.",
+    items: [
+      { q: "Bagaimana cara mendapatkan pricelist dan mengecek tanggal kosong?", a: "Langsung chat WhatsApp 0812-3595-3379 atau buka linktr.ee/ellenova.makeup untuk pricelist terbaru dan ketersediaan jadwal." },
+      { q: "Apakah bisa merias kulit yang sedang berjerawat atau bertekstur?", a: "Bisa. Ellenova punya teknik dan portofolio khusus untuk kulit berjerawat dan bertekstur, sehingga hasil akhirnya tetap halus, rapi, dan tahan lama." },
+      { q: "Apakah tersedia busana atau gaun pengantin?", a: "Ya, busana pengantin dapat dikoordinasikan melalui koleksi @zadabride_official." },
+      { q: "Apakah melayani panggilan ke luar Kota Kediri?", a: "Ya. Selain Kediri, Ellenova rutin melayani Nganjuk, Surabaya, dan Malang, serta area sekitar sesuai kesepakatan." },
+      { q: "Kapan jam operasional untuk konsultasi?", a: "Setiap hari, Senin sampai Minggu, pukul 08.00 – 19.00 WIB." },
+    ],
+  },
+  contact: {
+    kicker: "Lokasi & kontak",
+    title: "Amankan tanggal spesial Anda.",
+    body: "Ceritakan tanggal, kota, dan konsep yang Anda bayangkan. Admin akan membantu mengecek jadwal dan mengirim pricelist terbaru.",
+    address: "Alamat",
+    hours: "Jam buka",
+    hoursValue: "Senin – Minggu, 08.00 – 19.00 WIB",
+    phone: "WhatsApp",
+    directions: "Petunjuk arah di Google Maps",
+    links: "Tautan",
+  },
+  footer: {
+    rights: "Hak cipta dilindungi.",
+    credit: "Makeup Artist Kediri",
+  },
+  placeholder: "Foto portofolio menyusul",
+};
+
+export type Dict = typeof id;
