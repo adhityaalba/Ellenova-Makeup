@@ -42,3 +42,6 @@ next-env.d.ts
 
 # graphify
 graphify-out/
+
+# sumber gambar resolusi penuh (disimpan lokal)
+assets/source/

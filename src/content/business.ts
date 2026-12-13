@@ -36,38 +36,35 @@ export const business = {
 } as const;
 
 /**
- * Foto portofolio. Isi `src` dengan path di /public/images/portfolio/ setelah
- * klien mengirim foto asli. Selama `src` null, tampil placeholder berlabel.
+ * Gambar website. Saat ini ilustrasi yang dibuat dengan mcp-image (Gemini) untuk
+ * presentasi; ganti dengan foto portofolio asli Ellenova sebelum go-live.
+ * Sumber resolusi penuh: assets/source/ (lihat docs/asset-manifest.json).
  */
-export type PortfolioSlot = {
-  id: string;
-  src: string | null;
-  tone: "maroon" | "ivory" | "gold" | "ink";
-};
-
 export const looks = ["solo", "sunda", "modern", "white"] as const;
 export type LookId = (typeof looks)[number];
 
-export const lookPhotos: Record<LookId, PortfolioSlot> = {
-  solo: { id: "solo", src: null, tone: "maroon" },
-  sunda: { id: "sunda", src: null, tone: "gold" },
-  modern: { id: "modern", src: null, tone: "ink" },
-  white: { id: "white", src: null, tone: "ivory" },
-};
-
-export const heroPhoto: PortfolioSlot = { id: "hero", src: null, tone: "maroon" };
-
-export const galleryPhotos: PortfolioSlot[] = [
-  { id: "g1", src: null, tone: "ivory" },
-  { id: "g2", src: null, tone: "maroon" },
-  { id: "g3", src: null, tone: "gold" },
-  { id: "g4", src: null, tone: "ink" },
-  { id: "g5", src: null, tone: "maroon" },
-  { id: "g6", src: null, tone: "ivory" },
-  { id: "g7", src: null, tone: "gold" },
-];
-
-export const skinPhotos: { before: PortfolioSlot; after: PortfolioSlot } = {
-  before: { id: "skin-before", src: null, tone: "ink" },
-  after: { id: "skin-after", src: null, tone: "ivory" },
+export const images = {
+  hero: "/images/hero.jpg",
+  looks: {
+    solo: "/images/look-solo.jpg",
+    sunda: "/images/look-sunda.jpg",
+    modern: "/images/look-modern.jpg",
+    white: "/images/look-white.jpg",
+  } satisfies Record<LookId, string>,
+  services: {
+    engagement: "/images/svc-engagement.jpg",
+    prewedding: "/images/svc-prewedding.jpg",
+    graduation: "/images/svc-graduation.jpg",
+    party: "/images/svc-party.jpg",
+  } as Record<string, string>,
+  skin: "/images/skin.jpg",
+  attire: "/images/attire.jpg",
+  portfolio: [
+    "/images/pf-pelaminan.jpg",
+    "/images/pf-bts.jpg",
+    "/images/pf-eye.jpg",
+    "/images/pf-garden.jpg",
+    "/images/look-white.jpg",
+    "/images/svc-prewedding.jpg",
+  ],
 };

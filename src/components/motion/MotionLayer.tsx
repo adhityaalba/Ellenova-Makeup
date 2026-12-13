@@ -6,8 +6,7 @@ import { useEffect } from "react";
  * Satu koreografi untuk seluruh halaman (GSAP + ScrollTrigger + Lenis).
  * - Hero: tirai pelaminan terbuka, judul naik dari mask, garis ogee digambar.
  * - Section: reveal & stagger sekali jalan, garis paes digambar saat masuk viewport.
- * - Portofolio: rail horizontal di-pin di desktop; mobile memakai scroll-snap native.
- * - Proses: garis emas tumbuh mengikuti scroll.
+ * - Proses: garis emas tumbuh mengikuti scroll; parallax halus pada foto besar.
  * prefers-reduced-motion: semua dilewati, konten tampil apa adanya.
  */
 export function MotionLayer() {
@@ -99,48 +98,36 @@ export function MotionLayer() {
           );
         });
 
-        // Process line grows with scroll
-        const line = document.querySelector("[data-process-line]");
+        // Garis proses tumbuh mengikuti scroll (desktop), langkah muncul berurutan
+        const line = document.querySelector(".steps__line");
         if (line) {
           gsap.fromTo(
             line,
-            { strokeDasharray: 100, strokeDashoffset: 100 },
+            { scaleX: 0 },
             {
-              strokeDashoffset: 0,
+              scaleX: 1,
+              transformOrigin: "left center",
               ease: "none",
-              scrollTrigger: { trigger: "[data-process]", start: "top 70%", end: "bottom 60%", scrub: true },
+              scrollTrigger: { trigger: "[data-process]", start: "top 80%", end: "bottom 55%", scrub: true },
             },
           );
-          gsap.utils.toArray<HTMLElement>("[data-process-step]").forEach((step) => {
-            gsap.from(step, {
-              x: 20,
-              autoAlpha: 0,
-              duration: 0.9,
-              ease: "expo.out",
-              scrollTrigger: { trigger: step, start: "top 80%", once: true },
-            });
-          });
         }
+        gsap.from("[data-process-step]", {
+          y: 24,
+          autoAlpha: 0,
+          duration: 0.9,
+          stagger: 0.12,
+          ease: "expo.out",
+          scrollTrigger: { trigger: "[data-process]", start: "top 80%", once: true },
+        });
 
-        // Horizontal portfolio rail (desktop only)
-        const mm = gsap.matchMedia();
-        mm.add("(min-width: 56rem)", () => {
-          const rail = document.querySelector<HTMLElement>("[data-rail]");
-          const section = document.querySelector<HTMLElement>("[data-rail-section]");
-          if (!rail || !section) return;
-          const distance = () => Math.max(0, rail.scrollWidth - window.innerWidth);
-          gsap.to(rail, {
-            x: () => -distance(),
-            ease: "none",
-            scrollTrigger: {
-              trigger: section,
-              start: "top top",
-              end: () => `+=${distance()}`,
-              pin: true,
-              scrub: 0.6,
-              invalidateOnRefresh: true,
-            },
-          });
+        // Parallax halus pada foto besar
+        gsap.utils.toArray<HTMLElement>(".skin__media .photo img, .attire__media .photo img").forEach((img) => {
+          gsap.fromTo(
+            img,
+            { yPercent: -6, scale: 1.12 },
+            { yPercent: 6, ease: "none", scrollTrigger: { trigger: img.closest("section"), start: "top bottom", end: "bottom top", scrub: true } },
+          );
         });
       });
 

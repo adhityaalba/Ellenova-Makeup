@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
-import { lookPhotos, looks, type LookId } from "@/content/business";
+import { images, looks, type LookId } from "@/content/business";
 import type { Dict } from "@/content/dictionaries";
 import { fillTemplate } from "@/lib/whatsapp";
 import { PhotoFrame } from "@/components/ui/PhotoFrame";
@@ -70,16 +70,19 @@ export function LookSelector({ dict }: { dict: Dict }) {
 
       <div className="looks__stage" ref={stageRef} id="look-panel" role="tabpanel" aria-labelledby={`look-tab-${active}`}>
         <div className="looks__photo" data-look-photo>
-          <PhotoFrame
-            slot={lookPhotos[active]}
-            alt={`${dict.looks.kicker}: ${item.name}`}
-            placeholderLabel={dict.placeholder}
-            sizes="(min-width: 56rem) 30vw, 90vw"
-          />
+          {looks.map((id) => (
+            <PhotoFrame
+              key={id}
+              src={images.looks[id]}
+              alt={id === active ? item.alt : ""}
+              sizes="(min-width: 56rem) 34vw, 92vw"
+              className={id === active ? "is-active" : ""}
+            />
+          ))}
         </div>
         <div className="looks__panel" data-look-panel>
-          <h3 className="h3">{item.name}</h3>
-          <p className="lead">{item.body}</p>
+          <p className="look-tab__tag">{item.tag}</p>
+          <h3 className="h3 looks__name">{item.name}</h3>
           <ul className="looks__points">
             {item.points.map((pt) => (
               <li key={pt}>{pt}</li>

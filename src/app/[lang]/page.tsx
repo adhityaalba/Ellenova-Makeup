@@ -10,6 +10,7 @@ import { FloatingWa } from "@/components/sections/FloatingWa";
 import { Header } from "@/components/sections/Header";
 import { Hero } from "@/components/sections/Hero";
 import { Looks } from "@/components/sections/Looks";
+import { Marquee } from "@/components/sections/Marquee";
 import { Portfolio } from "@/components/sections/Portfolio";
 import { Process } from "@/components/sections/Process";
 import { Proof } from "@/components/sections/Proof";
@@ -53,6 +54,7 @@ export default async function Page({ params }: PageProps<"/[lang]">) {
       <Header dict={dict} locale={lang} />
       <main id="main">
         <Hero dict={dict} />
+        <Marquee dict={dict} />
         <Proof dict={dict} locale={lang} />
         <Looks dict={dict} />
         <Services dict={dict} />

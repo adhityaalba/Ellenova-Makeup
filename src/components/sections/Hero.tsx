@@ -1,5 +1,5 @@
 import type { Dict } from "@/content/dictionaries";
-import { heroPhoto } from "@/content/business";
+import { images } from "@/content/business";
 import { OgeeClipDefs, OgeeOutline } from "@/components/ui/Paes";
 import { PhotoFrame } from "@/components/ui/PhotoFrame";
 import { WaButton } from "@/components/ui/WaButton";
@@ -36,8 +36,8 @@ export function Hero({ dict }: { dict: Dict }) {
 
         <div className="hero__frame" data-hero-frame>
           <OgeeOutline />
-          <PhotoFrame slot={heroPhoto} alt={dict.hero.photoAlt} placeholderLabel={dict.placeholder} sizes="(min-width: 56rem) 26rem, 90vw" priority />
-          <div className="curtain" aria-hidden="true" data-curtain>
+          <PhotoFrame src={images.hero} alt={dict.hero.photoAlt} sizes="(min-width: 56rem) 30rem, 92vw" priority />
+          <div className="curtain" aria-hidden="true">
             <span />
             <span />
           </div>
@@ -45,9 +45,6 @@ export function Hero({ dict }: { dict: Dict }) {
       </div>
       <p className="hero__monument" aria-hidden="true" data-monument>
         Ellenova
-      </p>
-      <p className="hero__scroll" aria-hidden="true">
-        Scroll
       </p>
     </section>
   );

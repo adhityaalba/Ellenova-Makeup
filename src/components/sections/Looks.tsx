@@ -8,7 +8,6 @@ export function Looks({ dict }: { dict: Dict }) {
         <div className="section-head" data-reveal>
           <p className="kicker">{dict.looks.kicker}</p>
           <h2 id="looks-title" className="h2">{dict.looks.title}</h2>
-          <p className="lead">{dict.looks.lead}</p>
         </div>
         <LookSelector dict={dict} />
       </div>

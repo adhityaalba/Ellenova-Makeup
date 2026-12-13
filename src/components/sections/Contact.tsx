@@ -13,7 +13,6 @@ export function Contact({ dict }: { dict: Dict }) {
             <PaesDivider />
             <p className="kicker">{dict.contact.kicker}</p>
             <h2 id="contact-title" className="h2">{dict.contact.title}</h2>
-            <p className="lead">{dict.contact.body}</p>
             <div>
               <WaButton message={dict.wa.general} label={dict.cta.primary} variant="light" source="contact" />
             </div>
